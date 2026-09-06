@@ -1,0 +1,6 @@
+{
+  "name": "कलाMITRA - AI Artisan Studio & B2B Portal",
+  "description": "Simple, accessible AI-powered craft cataloging, fair-wage pricing, B2B orders, and government support for traditional Indian artisans.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
